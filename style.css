@@ -1,0 +1,4 @@
+:root { color-scheme: light dark; }
+body { font: 17px/1.6 -apple-system, system-ui, sans-serif; max-width: 40rem; margin: 0 auto; padding: 3rem 1.25rem; }
+h1 { font-size: 2rem; line-height: 1.2; } h2 { font-size: 1.15rem; margin-top: 2rem; }
+footer { margin-top: 3rem; opacity: .7; font-size: .9rem; }
